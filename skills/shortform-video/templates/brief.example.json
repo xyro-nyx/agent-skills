@@ -1,0 +1,71 @@
+{
+  "size": [720, 1280],
+  "fps": 30,
+  "gap": 0.42,
+  "tag": "SAMPLE DEMO",
+  "colors": {
+    "bg": "#F3EDE3",
+    "ink": "#1B1917",
+    "accent": "#FF5A1F"
+  },
+  "voice": {
+    "name": "hi-IN-SwaraNeural",
+    "rate": "+8%",
+    "lang": "hi"
+  },
+  "music": {
+    "mood": "upbeat",
+    "level": 0.2
+  },
+  "out_dir": "render",
+  "scenes": [
+    {
+      "kind": "photo",
+      "image": "assets/hero.jpg",
+      "focus": [0.5, 0.45],
+      "line": "Garmi mein paani garam ho jaata hai?",
+      "caption": "Garmi mein paani garam?",
+      "accent": "garam"
+    },
+    {
+      "kind": "photo",
+      "image": "assets/hero.jpg",
+      "focus": [0.5, 0.75],
+      "line": "Yeh bottle paani ko poore chobbis ghante thanda rakhti hai.",
+      "caption": "24 ghante thanda",
+      "accent": "thanda"
+    },
+    {
+      "kind": "photo",
+      "image": "assets/ice.jpg",
+      "focus": [0.5, 0.5],
+      "line": "Double wall steel, bahar se haath bhi nahi jalta.",
+      "caption": "Bahar se haath nahi jalta",
+      "accent": "nahi"
+    },
+    {
+      "kind": "photo",
+      "image": "assets/lifestyle.jpg",
+      "focus": [0.5, 0.5],
+      "line": "Gym, office, travel, har jagah saath.",
+      "caption": "Gym se office tak",
+      "accent": "har"
+    },
+    {
+      "kind": "price",
+      "kicker": "SIRF",
+      "price": "Rs 499",
+      "sub": "se shuru",
+      "bullets": ["1 litre", "Leak proof", "1 saal warranty"],
+      "badge": "Link niche",
+      "line": "Sirf chaar sau ninyaanve rupaye.",
+      "caption": "Rs 499"
+    },
+    {
+      "kind": "cta",
+      "headline": ["Link", "comment", "mein hai"],
+      "sub": "Aaj hi order karo",
+      "line": "Link comment mein hai, aaj hi order karo."
+    }
+  ]
+}
